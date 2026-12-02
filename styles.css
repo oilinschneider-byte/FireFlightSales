@@ -249,6 +249,47 @@ p { margin: 0 0 1em; }
 .form-status.err { color: #c2410c; }
 .form .fine { color: var(--muted); }
 
+/* Referrals */
+.hero-refer { margin: 28px 0 0; font-size: .95rem; color: var(--muted); }
+.hero-refer a { color: var(--accent-ink); font-weight: 600; text-decoration: none; }
+.hero-refer a:hover { text-decoration: underline; }
+.nav-links a[aria-current="page"] { color: var(--accent-ink); }
+.refer-hero { padding-bottom: 72px; }
+.refer-hero .hero-inner { max-width: var(--max); }
+.rewards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; max-width: 920px; }
+.reward { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; }
+.reward:first-child { border-color: var(--accent); box-shadow: 0 0 0 4px var(--accent-soft); }
+.reward .price-tag { margin-bottom: 4px; }
+.reward-big { font-size: 1.6rem; font-weight: 700; letter-spacing: -0.02em; margin: 0 0 6px; }
+.refer { display: grid; grid-template-columns: 1.35fr 1fr; gap: 20px; align-items: start; }
+.refer-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 32px; }
+.refer-card h3 { font-size: 1.3rem; margin-bottom: 4px; }
+.refer-sub { margin-bottom: 22px; font-size: .9rem; }
+.refer-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }
+.field-wide { grid-column: 1 / -1; }
+.opt { font-weight: 400; color: var(--muted); }
+.check { display: flex; gap: 10px; align-items: flex-start; font-size: .92rem; color: var(--ink-2); cursor: pointer; }
+.check input { width: 18px; height: 18px; margin: 3px 0 0; accent-color: var(--accent); flex: none; }
+.check.invalid span { color: #c2410c; }
+.refer-link { background: var(--accent-soft); border-color: #f5d9ad; }
+.refer-link .field input { background: #fff; }
+.ref-out { display: flex; align-items: center; gap: 10px; background: #fff; border: 1px solid #f5d9ad; border-radius: 10px; padding: 10px 10px 10px 14px; margin: -4px 0 20px; }
+.ref-out code { flex: 1; min-width: 0; overflow-wrap: anywhere; font-size: .85rem; color: var(--ink); }
+.ref-out[hidden] { display: none; }
+.refer-steps { margin: 0 0 18px; padding-left: 20px; color: var(--ink-2); font-size: .93rem; }
+.refer-steps li + li { margin-top: 6px; }
+.refer-link .fine a { color: var(--accent-ink); font-weight: 600; }
+.ref-note { margin: -4px 0 16px; font-size: .88rem; font-weight: 600; color: var(--accent-ink); }
+.ref-note[hidden] { display: none; }
+.faq details p a { color: var(--accent-ink); font-weight: 600; }
+@media (max-width: 860px) {
+  .refer, .rewards { grid-template-columns: 1fr; }
+}
+@media (max-width: 560px) {
+  .refer-card { padding: 24px 20px; }
+  .refer-fields { grid-template-columns: 1fr; }
+}
+
 /* Footer */
 .footer { padding: 36px 0; border-top: 1px solid var(--line); }
 .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; font-size: .9rem; }

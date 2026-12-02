@@ -40,6 +40,7 @@
         <a href="#fit">Who it's for</a>
         <a href="#pricing">Pricing</a>
         <a href="#faq">FAQ</a>
+        <a href="refer.html">Refer someone</a>
         <a href="#report" class="btn btn-sm">Get the free report</a>
       </nav>
     </div>
@@ -61,6 +62,7 @@
           <li>Pay only for meetings that happen</li>
           <li>You keep everything we build</li>
         </ul>
+        <p class="hero-refer">Know a founder who'd be a good fit? <a href="refer.html">Give them 2 free meetings, get $500 →</a></p>
       </div>
     </section>
 
@@ -265,9 +267,14 @@
             <summary>What do you need from me?</summary>
             <p>Approve scripts and lists within 5 days, show up to the meetings we book and follow up within 24 hours. That's it.</p>
           </details>
+          <details>
+            <summary>Do you pay for referrals?</summary>
+            <p>Yes. Introduce a company that becomes a client and you get $500 once they pay their first invoice: off your next invoice if you are a client, or by bank transfer or gift card if not. The company you refer gets its first 2 meetings free. See <a href="refer.html">Refer a company</a>.</p>
+          </details>
         </div>
       </div>
     </section>
+
 
     <!-- Report form -->
     <section class="section cta" id="report">
@@ -295,6 +302,8 @@
             <label for="customer">Who is your best customer?</label>
             <textarea id="customer" name="customer" rows="3" placeholder="e.g. Independent gyms with 2–5 locations"></textarea>
           </div>
+          <input type="hidden" name="referred_by" id="referred-by">
+          <p class="ref-note" id="ref-note" hidden></p>
           <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
           <button type="submit" class="btn btn-block">Send me my free report</button>
           <p class="form-status" role="status" aria-live="polite"></p>
